@@ -929,20 +929,66 @@ https://github.com/krashmeet033-sys/DSA2-CaseStudy-155-FiberNetwork
 - Dense runtime graph: `benchmarks/results/dense_runtime.png`
 - Graph plotting script: `scripts/plot_results.py`
 
-## 30. Author Information
 
-**Rashmeet Kaur Nanade**  
-Roll Number: 150096725165  
-B.Tech Computer Science and Engineering  
-ITM Skills University  
-Cohort: Demis Hassabis  
+## 30. Terminal Demonstrations
 
-**Subject:** Data Structures and Algorithms II  
-**Case Study No.:** 155  
-**Project:** Minimum-Cost Fiber Network Design  
+The following screenshots show the project build, algorithm execution, boundary-case handling, invalid-input validation, benchmark results, and correctness verification.
+
+### 30.1 Successful Build
+
+![Successful C++17 build](screenshots/01_build_success.png)
+
+### 30.2 Connected Graph Execution
+
+![Connected graph execution using Kruskal and Prim](screenshots/02_connected_graph.png)
+
+### 30.3 Disconnected Graph Execution
+
+![Disconnected graph minimum spanning forest](screenshots/03_disconnected_graph.png)
+
+### 30.4 Duplicate Edge Weights
+
+![Duplicate edge weights and multiple valid minimum spanning trees](screenshots/04_duplicate_weights.png)
+
+### 30.5 Boundary Cases
+
+**Single vertex:**
+
+![Single vertex boundary case](screenshots/05a_single_vertex_test.png)
+
+**Zero-weight edge:**
+
+![Zero-weight edge boundary case](screenshots/05b_zero_weight_edge_test.png)
+
+### 30.6 Invalid Input Handling
+
+![Invalid vertex, zero vertices, negative weight, and malformed input validation](screenshots/06_invalid_inputs.png)
+
+### 30.7 Benchmark Results
+
+![Sparse and dense benchmark results for Kruskal and Prim](screenshots/07_benchmark_results.png)
+
+### 30.8 Correctness Verification
+
+![Kruskal and Prim cross-check and exhaustive oracle verification](screenshots/08_correctness_verification.png)
+
+---
+
+## 31. Author Information
+
+**Rashmeet Kaur Nanade**\
+Roll Number: 150096725165\
+B.Tech Computer Science and Engineering\
+ITM Skills University\
+Cohort: Demis Hassabis
+
+**Subject:** Data Structures and Algorithms II\
+**Case Study No.:** 155\
+**Project:** Minimum-Cost Fiber Network Design
 
 **GitHub:** [krashmeet033-sys](https://github.com/krashmeet033-sys)
 
 ---
 
 *Academic project developed as part of the Data Structures and Algorithms II Case Study investigation.*
+
