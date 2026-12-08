@@ -1,0 +1,12 @@
+# Compiled binaries and generated build artifacts
+/build/
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editor / IDE metadata
+.vscode/
+.idea/

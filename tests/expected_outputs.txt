@@ -1,0 +1,64 @@
+Expected key results (timings and operation counts are machine-dependent):
+connected.txt:
+  Kruskal total cost = 14, components = 1, edges = 4
+  Prim total cost = 14, components = 1, edges = 4
+  Oracle = PASS, cost = 14
+disconnected.txt:
+  Kruskal total cost = 13, components = 2, edges = 3
+  Prim total cost = 13, components = 2, edges = 3
+  Exhaustive minimum spanning forest oracle = PASS, cost = 13
+single_vertex.txt:
+  both costs = 0, components = 1, edges = 0
+duplicate_weights.txt:
+  both costs = 3, components = 1, edges = 3
+self_loop_parallel.txt:
+  both costs = 5, components = 1, edges = 2
+invalid_vertex.txt:
+  non-zero exit; input error reports vertex index out of range
+
+Additional validation tests:
+
+zero_vertices:
+  input: V = 0, E = 0
+  expected: rejected
+  error: Require 1 <= V <= 200000 and 0 <= E <= 2000000
+  exit code = 1
+
+negative_weight:
+  input: 2 vertices, edge weight = -1
+  expected: rejected
+  error: Weights must be between 0 and 1000000000000 so total forest cost stays within 64-bit range
+  exit code = 1
+
+malformed_input:
+  input: missing edge data
+  expected: rejected
+  error: Missing or malformed edge at row 1
+  exit code = 1
+
+zero_weight_edge:
+  input: 2 vertices, one edge (0, 1, 0)
+  Kruskal total cost = 0, components = 1, edges = 1
+  Prim total cost = 0, components = 1, edges = 1
+  Cross-check = PASS
+  Exhaustive minimum spanning forest oracle = PASS, cost = 0
+  exit code = 0
+
+zero_vertices.txt:
+  rejected; error: Require 1 <= V <= 200000 and 0 <= E <= 2000000
+  exit code = 1
+
+negative_weight.txt:
+  rejected; error: Weights must be between 0 and 1000000000000 so total forest cost stays within 64-bit range
+  exit code = 1
+
+malformed_input.txt:
+  rejected; error: Missing or malformed edge at row 1
+  exit code = 1
+
+zero_weight_edge.txt:
+  Kruskal total cost = 0, components = 1, edges = 1
+  Prim total cost = 0, components = 1, edges = 1
+  Cross-check = PASS
+  Exhaustive minimum spanning forest oracle = PASS, cost = 0
+  exit code = 0

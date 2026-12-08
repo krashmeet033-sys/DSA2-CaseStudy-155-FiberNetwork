@@ -1,0 +1,41 @@
+# Run each input separately:
+# ./build/fiber_mst < tests/<file>
+
+1. connected.txt:
+   Connected graph; expected MST cost 14; 4 selected edges.
+
+2. disconnected.txt:
+   Two connected components {0,1,2} and {3,4}.
+   Expected minimum spanning forest cost 13;
+   2 components and 3 selected edges.
+
+3. single_vertex.txt:
+   One building; cost 0; zero edges; one component.
+
+4. duplicate_weights.txt:
+   Multiple optimal MSTs; expected cost 3;
+   3 selected edges. Edge sets may differ.
+
+5. self_loop_parallel.txt:
+   Self-loop ignored; parallel edges allowed;
+   expected cost 5; 2 selected edges.
+
+6. invalid_vertex.txt:
+   Reject input because vertex 3 is outside [0,2].
+
+Additional manual checks:
+- V=0 rejected.
+- Negative weight rejected.
+- Malformed or missing edge rejected.
+- Zero-weight edges accepted.
+7. zero_vertices.txt:
+   Reject V=0; expected non-zero exit and vertex-count validation error.
+
+8. negative_weight.txt:
+   Reject a negative edge weight; expected non-zero exit and weight-range error.
+
+9. malformed_input.txt:
+   Reject an edge row missing its weight; expected non-zero exit and malformed-input error.
+
+10. zero_weight_edge.txt:
+    Accept a zero-cost edge; expected MST cost 0, one component and one selected edge.
